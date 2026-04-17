@@ -1,0 +1,27 @@
+# Environment
+.env
+conda-env/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+*.egg
+
+# FAISS Index
+faiss_index/
+
+# Data folder (PDFs)
+data/
+
+# VS Code
+.vscode/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
